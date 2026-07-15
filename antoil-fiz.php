@@ -96,6 +96,7 @@
 
 					<div class="tab tab3">
 						<div class="faq-item">
+							<h5 class="title"><span>Свидетельство о гос. рег. - <i>предоставляется по требованию</i></span></h5>
 							<h5 class="title"><span>Нормативно-технический документ - <i>ТУ BY 100289066.145-2018</i></span></h5>
 					</div>
 				</div>

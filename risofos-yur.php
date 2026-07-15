@@ -93,9 +93,7 @@
 
 					<div class="tab tab3">
 						<div class="faq-item">
-							<h5 class="title"><span><a target="_blank" href="http://inmi/wp-content/uploads/2026/06/lucerna-reg.pdf">Свидетельство о гос. рег. (люцерна) - открыть</a></span></h5>
-							<h5 class="title"><span><a target="_blank" href="http://inmi/wp-content/uploads/2026/06/galega-reg.pdf">Свидетельство о гос. рег. (галега) - открыть</a></span></h5>
-							<h5 class="title"><span><a target="_blank" href="http://inmi/wp-content/uploads/2026/06/klever-reg.pdf">Свидетельство о гос. рег. (клевер) - открыть</a></span></h5>
+							<h5 class="title"><span>Свидетельство о гос. рег. - <i>предоставляется по требованию</i></span></h5>
 							<h5 class="title"><span>Нормативно-технический документ - <i>ТУ РБ 100289066.041-2008 </i></span></h5>
 						</div>
 					</div>

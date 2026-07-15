@@ -90,7 +90,7 @@
 
 					<div class="tab tab3">
 						<div class="faq-item">
-							<h5 class="title"><span><a target="_blank" href="http://inmi/wp-content/uploads/2026/06/laksil-ms2-sert.pdf">Свидетельство о гос. регистрации - смотреть</a></span></h5>
+							<h5 class="title"><span>Свидетельство о гос. рег. - <i>предоставляется по требованию</i></span></h5>
 							<h5 class="title"><span>Нормативно-технический документ - <i>ТУ РБ 100289066.190-2025</i></span></h5>
 						</div>
 					</div>

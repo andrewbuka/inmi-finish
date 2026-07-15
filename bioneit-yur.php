@@ -90,6 +90,7 @@
 
 					<div class="tab tab3">
 						<div class="faq-item">
+							<h5 class="title"><span>Свидетельство о гос. рег. - <i>предоставляется по требованию</i></span></h5>
 							<h5 class="title"><span>Нормативно-технический документ - <i>ТУ РБ 100289066.177-2023</i></span></h5>
 						</div>
 					</div>

@@ -4150,10 +4150,35 @@
 }
 
 .single-shop-left.my-single-shop-left .single-fiz-purchase .in-basket-p {
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    align-items: center;
     margin-top: 12px;
     color: #246e49;
     font-weight: 800;
+}
+
+.single-shop-left.my-single-shop-left .single-fiz-purchase .in-basket-p__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border: 1px solid rgba(36, 110, 73, .25);
+    border-radius: 999px;
+    background: #fff;
+    color: #246e49;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.single-shop-left.my-single-shop-left .single-fiz-purchase .in-basket-p__link:hover {
+    background: #246e49;
+    color: #fff;
+    transform: translateY(-1px);
 }
 
 .single-shop-left.my-single-shop-left .single-fiz-purchase .in-basket-p.none {

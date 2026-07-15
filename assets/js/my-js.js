@@ -264,7 +264,10 @@ const getSingleProductBasketText = () => {
     if (!inBasketText) {
         inBasketText = document.createElement('span')
         inBasketText.classList.add('in-basket-p', 'none')
-        inBasketText.innerHTML = 'В корзине <span class="in-basket-span">1</span> шт.'
+        inBasketText.innerHTML = `
+            <span class="in-basket-p__status">В корзине <span class="in-basket-span">1</span> шт.</span>
+            <a class="in-basket-p__link" href="/basket/">Перейти в корзину</a>
+        `
         singleFizProduct.querySelector('.btn-wishlist').insertAdjacentElement('afterend', inBasketText)
     }
 
